@@ -1,0 +1,167 @@
+/* meni prelazi u hamburger */
+@media screen and (max-width: 1200px) {
+
+    .pretraga-polje{
+        max-width: none;
+    }
+
+    .hamburger{
+        display: block;
+        cursor: pointer;
+        padding: 14px 6px;
+    }
+
+    .hamburger span{
+        display: block;
+        width: 28px;
+        height: 3px;
+        margin: 6px 0;
+        background-color: var(--led);
+    }
+
+    #nav{
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        max-height: 80vh;
+        overflow-y: auto;
+        background-color: var(--panel);
+        border-bottom: 2px solid var(--zad);
+    }
+
+    #nav ul{
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 5% 16px 5%;
+    }
+
+    #nav a{
+        display: block;
+        padding: 10px 0;
+    }
+
+    #meni-prekidac:checked ~ #nav{
+        display: block;
+    }
+
+}
+
+/* tableti */
+@media screen and (max-width: 992px) {
+
+    h1{
+        font-size: 48px;
+    }
+
+    h2{
+        font-size: 34px;
+    }
+
+    .proizvodi{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .proizvod img{
+        height: 300px;
+    }
+
+    .kategorije{
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .autor-mreza{
+        gap: 24px;
+    }
+
+}
+
+/* telefoni */
+@media screen and (max-width: 576px) {
+
+    html{
+        scroll-padding-top: 130px;
+    }
+
+    h1{
+        font-size: 34px;
+    }
+
+    h2{
+        font-size: 28px;
+    }
+
+    #header{
+        flex-wrap: wrap;
+        gap: 0 18px;
+    }
+
+    .pretraga-polje{
+        order: 5;
+        flex-basis: 100%;
+        padding-bottom: 10px;
+    }
+
+    .korpa-link{
+        margin-left: auto;
+    }
+
+    .sekcija{
+        padding: 50px 0;
+    }
+
+    .baner{
+        min-height: 400px;
+    }
+
+    .baner-jett, .baner-drugi{
+        min-height: 300px;
+    }
+
+    .traka ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .alati{
+        grid-template-columns: 1fr;
+    }
+
+    .proizvodi{
+        gap: 10px;
+    }
+
+    .proizvod img{
+        height: 220px;
+    }
+
+    .proizvod-tekst{
+        padding: 10px;
+    }
+
+    .proizvod h3{
+        font-size: 16px;
+    }
+
+    .proizvod .dodaj{
+        width: 100%;
+    }
+
+    .kategorije{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #forma{
+        grid-template-columns: 1fr;
+    }
+
+    .autor-mreza{
+        grid-template-columns: 1fr;
+    }
+
+    .futer-mreza{
+        grid-template-columns: 1fr;
+    }
+
+}

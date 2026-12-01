@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+
+<html lang="sr">
+
+<head>
+
+	<title>KIM | Prodavnica igara | Valorant</title>
+	<meta charset="utf-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<meta name="description" content="KIM je prodavnica video igara u Valorant stilu: igre u trendu, uskoro u ponudi, i najprodavanije igre."/>
+	<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg"/>
+	<link rel="preconnect" href="https://fonts.googleapis.com"/>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Quicksand:wght@400;500;700&display=swap"/>
+	<link rel="stylesheet" href="assets/css/style.css"/>
+	<link rel="stylesheet" href="assets/css/responsive.css"/>
+
+</head>
+
+<body>
+
+	<div id="header">
+
+		<a href="#pocetna" class="logo">
+			<img src="assets/img/logo.svg" alt="logo"/>
+			<span>KIM</span>
+		</a>
+
+		<form class="pretraga-polje" role="search" action="#ponuda">
+			<input type="search" id="pretraga" placeholder="Pretraži igre..."/>
+		</form>
+
+		<a href="#korpa" class="korpa-link">Korpa</a>
+
+		<!-- meni za telefon-->
+		<input type="checkbox" id="meni-prekidac"/>
+		<label for="meni-prekidac" class="hamburger"><span></span></label>
+
+		<div id="nav">
+			<ul>
+				<li><a href="#pocetna">Početna</a></li>
+				<li><a href="#ponuda">U trendu</a></li>
+				<li><a href="#uskoro">Uskoro</a></li>
+				<li><a href="#najprodavanije">Najprodavanije</a></li>
+				<li><a href="#porudzbina">Porudžbina</a></li>
+				<li><a href="autor.html">Autor</a></li>
+				<li><a href="KIM.rar" download>ZIP</a></li>
+			</ul>
+		</div>
+
+	</div>
+
+	<div class="platforme">
+		<a href="#ponuda">PC</a>
+		<a href="#ponuda">Xbox</a>
+		<a href="#kategorije">Kategorije</a>
+	</div>
+
+	<div id="sadrzaj">
+
+		
+		<div id="pocetna" class="baner">
+			<div class="kontejner">
+				<p class="oznaka">Nove ponude</p>
+				<h1>KIM prodavnica igara</h1>
+				<p>Pogledaj najnovije igre sa popustom i izaberi svoju sledeću igru.</p>
+				<a href="#ponuda" class="dugme">Pogledaj ponude</a>
+			</div>
+		</div>
+
+
+		<div id="ponuda" class="sekcija">
+			<div class="kontejner">
+				<h2>U trendu</h2>
+				<div class="alati">
+					<label class="filter">Kategorija
+						<select id="kategorija">
+							<option value="sve">Sve kategorije</option>
+							<option value="akcija">Akcija</option>
+							<option value="pucacina">Pucačine</option>
+							<option value="avantura">Avanture</option>
+							<option value="trke">Trke</option>
+						</select>
+					</label>
+					<label class="filter">Sortiraj
+						<select id="sortiranje">
+							<option value="preporuceno">Preporučeno</option>
+							<option value="cena-rastuce">Cena: od najniže</option>
+							<option value="cena-opadajuce">Cena: od najviše</option>
+							<option value="naziv">Po nazivu</option>
+						</select>
+					</label>
+				</div>
+				<div id="proizvodi" class="proizvodi">
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/phantom.png" alt="Phantom Blade Zero"/>
+							<p class="popust">-19%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Phantom Blade Zero</h3>
+							<div class="proizvod-dno">
+								<p class="cena">48,50 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/call.png" alt="Call of Duty"/>
+							<p class="popust">-37%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Call of Duty: Modern Warfare 4</h3>
+							<div class="proizvod-dno">
+								<p class="cena">55,40 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/control.png" alt="CONTROL Resonant Deluxe"/>
+							<p class="popust">-44%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>CONTROL Resonant Deluxe</h3>
+							<div class="proizvod-dno">
+								<p class="cena">39,41 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/valheim.png" alt="Valheim"/>
+							<p class="popust">-34%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Valheim</h3>
+							<div class="proizvod-dno">
+								<p class="cena">19,70 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/star.png" alt="Star Wars"/>
+							<p class="popust">-35%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Star Wars: Galactic Racer</h3>
+							<div class="proizvod-dno">
+								<p class="cena">38,75 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/sulfur.png" alt="Sulfur"/>
+							<p class="popust">-38%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Sulfur</h3>
+							<div class="proizvod-dno">
+								<p class="cena">18,50 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/wardogs.png" alt="WARDOGS"/>
+							<p class="popust">-18%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>WARDOGS</h3>
+							<div class="proizvod-dno">
+								<p class="cena">32,73 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/over.png" alt="Over the Hill"/>
+							<p class="popust">-44%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Over the Hill</h3>
+							<div class="proizvod-dno">
+								<p class="cena">14,12 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+		<div class="traka">
+			<ul class="kontejner">
+				<li><strong>Super brzo</strong> Digitalna isporuka</li>
+				<li><strong>Pouzdano</strong> Jasne cene i popusti</li>
+				<li><strong>Podrška</strong> Odgovori na česta pitanja</li>
+			</ul>
+		</div>
+
+
+		
+		<div id="uskoro" class="sekcija">
+			<div class="kontejner">
+				<h2>Uskoro u ponudi</h2>
+				<div class="proizvodi">
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/warhammer.png" alt="Warhammer"/>
+							<p class="popust">-29%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Warhammer 40,000: Dawn of War IV Commander Edition</h3>
+							<p class="datum">Izlazi 3. decembar 2026.</p>
+							<div class="proizvod-dno">
+								<p class="cena">63,50 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">Rezerviši</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/attack.png" alt="Attack on Titan 3 Deluxe"/>
+							<p class="popust">-22%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">Xbox</p>
+							<h3>Attack on Titan 3 Deluxe</h3>
+							<p class="datum">Izlazi 10. decembar 2026.</p>
+							<div class="proizvod-dno">
+								<p class="cena">76,64 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">Rezerviši</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/metro.png" alt="Metro 2039 Deluxe"/>
+							<p class="popust">-23%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Metro 2039 Deluxe</h3>
+							<p class="datum">Izlazi 3. februar 2027.</p>
+							<div class="proizvod-dno">
+								<p class="cena">76,64 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">Rezerviši</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/fable.png" alt="Fable Premium Edition"/>
+							<p class="popust">-30%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">Xbox</p>
+							<h3>Fable Premium Edition</h3>
+							<p class="datum">Izlazi 22. februar 2027.</p>
+							<div class="proizvod-dno">
+								<p class="cena">76,42 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">Rezerviši</button>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+
+		<div class="baner baner-jett">
+			<div class="kontejner">
+				<p class="oznaka">Popusti</p>
+				<h2 id="baner-jett">Veliki popusti</h2>
+				<p>Pogledaj najprodavanije igre po sniženim cenama.</p>
+				<a href="#najprodavanije" class="dugme">Pogledaj igre</a>
+			</div>
+		</div>
+
+
+		<div id="najprodavanije" class="sekcija tamnija">
+			<div class="kontejner">
+				<h2>Najprodavanije</h2>
+				<div class="proizvodi">
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/red.png" alt="Red Dead Redemption 2 Ultimate"/>
+							<p class="popust">-82%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Red Dead Redemption 2 Ultimate</h3>
+							<div class="proizvod-dno">
+								<p class="cena">17,62 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/minecraft.png" alt="Minecraft"/>
+							<p class="popust">-51%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Minecraft: Java &amp; Bedrock</h3>
+							<div class="proizvod-dno">
+								<p class="cena">16,20 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/gta.png" alt="GTA V"/>
+							<p class="popust">-67%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Grand Theft Auto V Enhanced</h3>
+							<div class="proizvod-dno">
+								<p class="cena">9,84 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="proizvod">
+						<div class="omot">
+							<img src="assets/img/kerbal.png" alt="Kerbal"/>
+							<p class="popust">-74%</p>
+						</div>
+						<div class="proizvod-tekst">
+							<p class="oznaka">PC</p>
+							<h3>Kerbal Space Program Complete</h3>
+							<div class="proizvod-dno">
+								<p class="cena">16,41 $</p>
+								<button type="button" class="dugme dugme-malo dodaj">U korpu</button>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+
+		<div class="baner baner-drugi">
+			<div class="kontejner">
+				<p class="oznaka">Sve kategorije</p>
+				<h2 id="baner2">Pronađi svoju igru</h2>
+				<p>Pregledaj ponudu po kategorijama i dodaj omiljene igre u korpu.</p>
+				<a href="#ponuda" class="dugme">Izaberi igru</a>
+			</div>
+		</div>
+
+
+		<div id="kategorije" class="sekcija">
+			<div class="kontejner">
+				<h2>Kategorije</h2>
+				<ul class="kategorije">
+					<li><a href="#ponuda">Pucačine</a></li>
+					<li><a href="#ponuda">Avanture</a></li>
+					<li><a href="#ponuda">Strategije</a></li>
+					<li><a href="#ponuda">Trke</a></li>
+					<li><a href="#ponuda">Simulacije</a></li>
+				</ul>
+
+				<div id="korpa" class="korpa">
+					<h3 id="korpa-naslov">Tvoja korpa (<span id="broj-u-korpi">0</span>)</h3>
+					<ul id="stavke-korpe">
+						<li class="prazno">Korpa je trenutno prazna.</li>
+					</ul>
+					<p class="ukupno">Ukupno: <span id="ukupno">0,00</span> $</p>
+				</div>
+			</div>
+		</div>
+
+		
+		<div id="porudzbina" class="sekcija tamnija">
+			<div class="kontejner uzak">
+				<h2>Porudžbina</h2>
+				<p class="uvod">Popuni podatke. Polja sa zvezdicom su obavezna.</p>
+
+				<!-- novalidate: proveru (regex) i ispis grešaka radi tvoj JavaScript -->
+				<form id="forma" action="#" method="post" novalidate>
+
+	<div class="polje">
+		<label>Ime i prezime *
+			<input type="text" name="ime" placeholder="Ana Anić" autocomplete="name" required/>
+		</label>
+		<span class="greska"></span>
+	</div>
+
+	<div class="polje">
+		<label>Email *
+			<input type="email" name="email" placeholder="ana@primer.rs" autocomplete="email" required/>
+		</label>
+		<span class="greska"></span>
+	</div>
+
+	<div class="polje">
+		<label>Telefon *
+			<input type="tel" name="telefon" placeholder="0601234567" autocomplete="tel" required/>
+		</label>
+		<span class="greska"></span>
+	</div>
+
+	<div class="polje">
+		<label>Grad *
+			<select name="grad" required>
+				<option value="">Izaberi grad</option>
+				<option value="beograd">Beograd</option>
+				<option value="novi-sad">Novi Sad</option>
+				<option value="nis">Niš</option>
+				<option value="kragujevac">Kragujevac</option>
+				<option value="kraljevo">Kraljevo</option>
+			</select>
+		</label>
+		<span class="greska"></span>
+	</div>
+
+	<div class="polje cela">
+	<p class="naslov-polja">Način plaćanja *</p>
+	<label><input type="radio" name="placanje" value="pouzecem"/> Pouzećem</label>
+	<label><input type="radio" name="placanje" value="karticom"/> Karticom</label>
+	<span class="greska"></span>
+</div>
+
+	<div class="polje cela">
+		<label>Napomena
+			<textarea name="napomena" rows="4" placeholder="Poruka uz porudžbinu..."></textarea>
+		</label>
+		<span class="greska"></span>
+	</div>
+
+
+	<button type="submit" class="dugme cela">Pošalji porudžbinu</button>
+
+	<p id="potvrda" class="cela"></p>
+
+</form>
+			</div>
+		</div>
+
+
+				<div id="pitanja" class="sekcija">
+			<div class="kontejner uzak">
+				<h2>Česta pitanja</h2>
+
+				<div class="pitanje">
+					<h3>Šta je KIM i kako funkcioniše?</h3>
+					<p>KIM je internetska platforma koja prodaje digitalne video igre, nudeći popuste na širokom spektru naslova na različitim igračkim platformama.</p>
+				</div>
+
+				<div class="pitanje">
+					<h3>Zašto KIM nije tržište?</h3>
+					<p>Za razliku od drugih web lokacija, ne dozvoljavamo prodavcima trećih strana da ponude svoje igre na KIM-u. Igre koje prodajemo dolaze direktno od naših dobavljača.</p>
+				</div>
+
+				<div class="pitanje">
+    				<h3>Koje metode plaćanja mogu da koristim za kupovinu na KIM-U?</h3>
+    				<p>KIM podržava plaćanje pouzećem i kreditnom/debitnom karticom. </p>
+				</div>
+
+				<div class="pitanje">
+					<h3>Da li KIM ima legitimnu i pouzdanu web lokaciju?</h3>
+					<p>Našoj platformi veruju milioni gejmera širom sveta. Sa preko 10 godina iskustva u industriji, izgradili smo solidnu reputaciju zasnovanu na našoj ljubavi i brizi za naše kupce.</p>
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+	<div id="footer">
+
+		<div class="kontejner futer-mreza">
+
+			<div>
+				<p class="futer-naslov">KIM</p>
+				<p>Prodavnica igara.</p>
+			</div>
+
+			<div>
+				<p class="futer-naslov">Navigacija</p>
+				<ul>
+					<li><a href="#pocetna">Početna</a></li>
+					<li><a href="#ponuda">U trendu</a></li>
+					<li><a href="#uskoro">Uskoro</a></li>
+					<li><a href="#najprodavanije">Najprodavanije</a></li>
+					<li><a href="#porudzbina">Porudžbina</a></li>
+					<li><a href="autor.html">Autor</a></li>
+					<li><a href="KIM.rar" download>ZIP</a></li>
+				</ul>
+			</div>
+
+			<div>
+				<p class="futer-naslov">Projekat</p>
+				<ul>
+					<li><a href="dokumentacija.pdf" target="_blank">Dokumentacija</a></li>
+				</ul>
+			</div>
+
+		</div>
+
+		<p class="napomena" lang="en">Made with passion by the KIM team.</p>
+
+	</div>
+
+
+
+	<script src="script.js"></script>
+
+</body>
+
+</html>

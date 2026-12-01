@@ -1,0 +1,555 @@
+:root{
+    --tamna: #0f1a24;
+    --panel: #1f3a4d;
+    --sivoplava: #8fa7b8;
+    --led: #e6f0f2;
+    --zad: #4fe0c0;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body{
+    font-family: "Quicksand", Arial, sans-serif;
+    background-color: var(--tamna);
+    color: var(--led);
+    line-height: 1.6;
+}
+
+h1, h2, h3, .logo, .futer-naslov{
+    font-family: "Oswald", "Arial Narrow", sans-serif;
+    text-transform: uppercase;
+    line-height: 1.15;
+}
+
+h1{
+    font-size: 64px;
+    margin: 8px 0 18px;
+}
+
+h2{
+    font-size: 42px;
+    border-left: 6px solid var(--zad);
+    padding-left: 14px;
+    margin-bottom: 14px;
+}
+
+h3{
+    font-size: 21px;
+    margin-bottom: 6px;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+label{
+    display: block;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.polje.cela label{
+    display: inline-block;
+    margin: 8px 24px 0 0;
+}
+
+.kontejner{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.uzak{
+    max-width: 780px;
+}
+
+.sekcija{
+    padding: 70px 0;
+}
+
+.sekcija h2{
+	margin-bottom: 40px; 	
+}
+
+.tamnija{
+    background-color: #0b141c;
+}
+
+.uvod{
+    color: var(--sivoplava);
+    max-width: 640px;
+    margin-bottom: 32px;
+}
+
+.oznaka{
+    color: var(--zad);
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+.dugme{
+    display: inline-block;
+    background-color: var(--zad);
+    color: var(--tamna);
+    border: 2px solid var(--zad);
+    border-radius: 4px;
+    padding: 12px 26px;
+    font-family: "Quicksand", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.25s, border-color 0.25s;
+}
+
+.dugme:hover{
+    background-color: var(--led);
+    border-color: var(--led);
+}
+
+.dugme-malo{
+    padding: 7px 16px;
+    font-size: 14px;
+}
+
+#header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    padding: 0 2.5%;
+    background-color: var(--panel);
+    border-bottom: 2px solid var(--zad);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.logo img{
+    width: 42px;
+    height: 42px;
+}
+
+#nav ul{
+    display: flex;
+    gap: 18px;
+}
+
+#nav a{
+    font-weight: 700;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+#nav a:hover{
+    color: var(--zad);
+    border-color: var(--zad);
+}
+
+#meni-prekidac{
+    display: none;
+}
+
+.hamburger{
+    display: none;
+}
+
+.pretraga-polje{
+    flex: 1;
+    max-width: 340px;
+}
+
+.pretraga-polje input{
+    margin: 0;
+    padding: 9px 12px;
+    background-color: var(--tamna);
+}
+
+.korpa-link{
+    font-weight: 700;
+    color: var(--zad);
+}
+
+.platforme{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 34px;
+    padding: 10px 16px;
+    background-color: #0b141c;
+    font-weight: 700;
+}
+
+.platforme a:hover{
+    color: var(--zad);
+}
+
+.baner{
+    display: flex;
+    align-items: flex-end;
+    min-height: 460px;
+    padding: 40px 0;
+    background:
+        linear-gradient(90deg, rgba(15, 26, 36, 0.92), rgba(15, 26, 36, 0.1)),
+        url("../img/sage-baner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #1d3140;
+}
+
+.baner-jett{
+    min-height: 340px;
+    background:
+        linear-gradient(90deg, rgba(15, 26, 36, 0.92), rgba(15, 26, 36, 0.1)),
+        url("../img/jett-baner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #1f3a4d;
+}
+
+.baner-drugi{
+    min-height: 340px;
+    background:
+        linear-gradient(90deg, rgba(15, 26, 36, 0.92), rgba(15, 26, 36, 0.1)),
+        url("../img/sage-baner2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #1f3a4d;
+}
+
+.baner h1{
+    max-width: 620px;
+}
+
+.baner h2{
+    margin-top: 8px;
+}
+
+.baner p{
+    max-width: 460px;
+    margin-bottom: 18px;
+}
+
+.traka{
+    background-color: var(--sivoplava);
+    color: var(--tamna);
+    padding: 18px 0;
+}
+
+.traka ul{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.traka strong{
+    display: block;
+    font-family: "Oswald", sans-serif;
+    text-transform: uppercase;
+    font-size: 19px;
+}
+
+.alati{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+input, select, textarea{
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    background-color: var(--panel);
+    color: var(--led);
+    border: 1px solid #416075;
+    font-family: "Quicksand", Arial, sans-serif;
+    font-size: 16px;
+}
+
+.kvacica{
+    display: inline;
+    width: auto;
+    margin: 0 6px 0 0;
+    padding: 0;
+    accent-color: var(--zad);
+}
+
+.proizvodi{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.proizvod{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--panel);
+    border: 1px solid #284152;
+    overflow: hidden;
+    transition: border-color 0.25s, transform 0.25s;
+}
+
+.proizvod:hover{
+    border-color: var(--zad);
+    transform: translateY(-5px);
+}
+
+.proizvod img{
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.omot{
+    position: relative;
+}
+
+.popust{
+    position: absolute;
+    right: 0;
+    top: 10px;
+    padding: 3px 10px;
+    background-color: var(--zad);
+    color: var(--tamna);
+    font-weight: 700;
+}
+
+.proizvod-tekst{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px;
+    gap: 4px;
+}
+
+.proizvod-dno{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 50px;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+.cena{
+    font-family: "Oswald", sans-serif;
+    font-size: 21px;
+    color: var(--zad);
+}
+
+.datum{
+    font-size: 14px;
+    color: var(--sivoplava);
+}
+
+.kategorije{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+.kategorije a{
+    display: block;
+    height: 100%;
+    padding: 28px 10px;
+    text-align: center;
+    font-weight: 700;
+    background-color: #1f3a4d;
+    border-bottom: 3px solid var(--sivoplava);
+    transition: 0.25s;
+}
+
+.kategorije a:hover{
+    border-color: var(--zad);
+    color: var(--zad);
+}
+
+.korpa{
+    margin-top: 34px;
+    padding: 24px;
+    background-color: var(--panel);
+    border-left: 5px solid var(--zad);
+}
+
+.korpa li{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #284152;
+}
+
+.prazno{
+    color: var(--sivoplava);
+}
+
+.ukupno{
+    margin-top: 12px;
+    font-weight: 700;
+    text-align: right;
+}
+
+#forma{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.cela{
+    grid-column: 1 / -1;
+}
+
+fieldset{
+    border: 0;
+    min-width: 0;
+}
+
+fieldset label{
+    display: inline-block;
+    margin: 8px 24px 0 0;
+}
+
+
+.greska{
+    display: block;
+    min-height: 20px;
+    color: #ffc86b;
+    font-size: 14px;
+}
+
+
+.neispravno{
+    border: 1px solid #ffc86b;
+}
+
+.poruka{
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid var(--zad);
+    background-color: var(--panel);
+}
+
+
+.pitanje{
+    background-color: var(--panel);
+    margin-bottom: 12px;
+    padding: 16px;
+    border-left: 3px solid var(--sivoplava);
+    transition: border-color 0.25s;
+}
+
+.pitanje:hover{
+    border-color: var(--zad);
+}
+
+.pitanje h3{
+    font-family: "Quicksand", Arial, sans-serif;
+    text-transform: none;
+    font-size: 17px;
+}
+
+.pitanje p{
+    color: var(--sivoplava);
+}
+
+
+.autor{
+    min-height: 60vh;
+}
+
+.autor-mreza{
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.autor-mreza img{
+    width: 100%;
+    border: 3px solid var(--zad);
+}
+
+.autor-mreza p{
+    margin-bottom: 16px;
+}
+
+
+#footer{
+    background-color: var(--panel);
+    border-top: 2px solid var(--zad);
+    padding: 46px 0 20px 0;
+}
+
+.futer-mreza{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+}
+
+.futer-naslov{
+    font-size: 20px;
+    color: var(--zad);
+    margin-bottom: 12px;
+}
+
+#footer a:hover{
+    color: var(--zad);
+    text-decoration: underline;
+}
+
+.napomena{
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto 0 auto;
+    padding-top: 18px;
+    border-top: 1px solid #355064;
+    font-size: 13px;
+    color: var(--sivoplava);
+    text-align: center;
+}
+
+#potvrda:not(:empty){
+    padding: 14px;
+    border: 1px solid var(--zad);
+    background-color: var(--panel);
+}
